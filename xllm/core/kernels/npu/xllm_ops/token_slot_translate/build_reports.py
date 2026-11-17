@@ -206,8 +206,20 @@ bash run_acceptance.sh /workspace/task5-slot-acceptance
 性能按照完整 prepared.run 的墙钟耗时测量；各预热 50 次，6 轮、每轮 200 次，
 同机比较冻结基线，10000 次配对 bootstrap，seed=20261031，线性分位数。
 
-本材料描述本地设备自测结果；个人仓库地址、远程分支和 PR 尚未发布。
+本材料描述单个逻辑 NPU 的组件自测结果；不等于 xLLM 全仓构建或上游 CI 通过。
+个人仓库、分支、目录与固定代码 commit 见 source_version.json。
 """
+    version_path = src / "source_version.json"
+    if version_path.exists():
+        version = json.loads(version_path.read_text())
+        instruction += (
+            "\n固定源码：\n\n"
+            + "\n".join(
+                f"- {key}: {version.get(key, 'not recorded')}"
+                for key in ("repository", "branch", "directory", "code_commit", "code_url", "pr_status")
+            )
+            + "\n"
+        )
     (out / "1 自验证步骤说明.md").write_text(instruction)
     for name in (
         "result.json",

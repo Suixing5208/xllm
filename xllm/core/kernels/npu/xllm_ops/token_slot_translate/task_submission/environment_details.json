@@ -1,0 +1,11 @@
+{
+  "hostname": "ac3a3bc32a52",
+  "cann_root": "/usr/local/Ascend/cann-9.1.0",
+  "cann_files": {
+    "/usr/local/Ascend/cann-9.1.0/aarch64-linux/ascend_toolkit_install.info": "package_name=Ascend-cann-toolkit\nversion=9.1.0\ninnerversion=V100R001C11SPC001B243\ncompatible_version=[V100R001C15],[V100R001C21],[V100R001C23],[V100R001C10]\narch=aarch64\nos=linux\npath=/usr/local/Ascend/cann-9.1.0\n"
+  },
+  "torch": "2.10.0+cpu",
+  "torch-npu": "2.10.0.post4",
+  "triton-ascend": "3.2.2",
+  "openpyxl": "absent"
+}

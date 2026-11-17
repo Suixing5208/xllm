@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/Suixing5208/xllm",
+  "upstream": "https://github.com/xLLM-AI/xllm",
+  "branch": "feat/token-slot-triton",
+  "directory": "xllm/core/kernels/npu/xllm_ops/token_slot_translate",
+  "code_commit": "a276c9bb7ad33fd4115d261f7b4b8306b1551d82",
+  "code_url": "https://github.com/Suixing5208/xllm/tree/a276c9bb7ad33fd4115d261f7b4b8306b1551d82/xllm/core/kernels/npu/xllm_ops/token_slot_translate",
+  "author": "suixing <suixing5208@qq.com>",
+  "validation_environment": "DevEnv_109476",
+  "source_sha256": {
+    "\u8bbe\u8ba1\u6587\u6863.md": "b209b291f40ace6833047498d954f321164ebfc81800eb613e6117335ea2578d",
+    "run_acceptance.sh": "3caa2aae78eed45d7bafcaadab287bfedb338e8b608db4628956596d8a3bdc0a",
+    "build_reports.py": "a7c803088c6c3e8f5ba92eb994a83e9b5fbb8cc25daf0f979fa2dd19764006cd",
+    "ruff.toml": "e1a858f40bd8f90ada0ac4d8fd96ebe8bc34267a4fc888f91a66aecf56b78176",
+    "golden.py": "e147c5e1ed72ea60a770b71e3616024ac8cbf6fdbb84ca5ac668865a8307edea",
+    "benchmark.py": "929a694ddcaeba20710fa84f2c511c50bb2d390c7a9ecf633d690d822804e844",
+    "solution.py": "d07c40a27352535b749d5575741528d681b0c105f01b007455b88919e42f805c",
+    "slot_kernel.py": "38d4d09408d2a3a481be58cd9d3d2725c5d81a4d8682fb4f78643528c1b2c2fd",
+    "generate_data.py": "ad255151daf204d1aa98182aa487a600d17c24688b5ba1a2c03cbc3804d5fce4",
+    "\u9a8c\u6536\u6838\u5bf9\u8868.md": "0b6288eaa8313f6ed6ab2e130af12da7057d7057ada1719c8c577a287834fee4",
+    "verify.py": "6078ceabf9f2551ba6db739a9cda765e0c535b490d8e3699887909ddb135c10f",
+    "case.json": "907a1ada53ea91d13f2180b435940f68fac0fc84c97be91a3b476e004b2ba254",
+    "README.md": "c3b18654d435cb24bc8af0242251743ba6e1af1647344872ab22236a30697ffe",
+    "op.json": "9a42c810710e390600ccba62f94817e580ad6c9e879f53b242cca047daabe465",
+    "__init__.py": "abf8d5afa7459232d90e96bb0fe4fbcc8cf53ff72773c11afac807c5d05ea77a",
+    "requirements.txt": "e755420be39efc38e4e140ed3cbcea47fcee207490f1dcc6841beb21bba3ce11"
+  },
+  "pr_status": "branch pushed; PR creation pending Suixing5208 GitHub API login",
+  "acceptance_exit_code": 0
+}

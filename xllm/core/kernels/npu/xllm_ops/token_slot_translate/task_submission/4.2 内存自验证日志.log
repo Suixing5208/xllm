@@ -1,0 +1,36 @@
+{"id": "slot_perf_small", "engineering": {"active_before_bytes": 134144, "active_after_bytes": 134144, "peak_increment_bytes": 16896, "output_bytes": 16384, "repeat20_released": "PASS", "two_streams": "PASS", "retained_outputs_independent": "PASS", "baseline_peak_increment_bytes": 102400, "baseline_output_bytes": 16384, "baseline_active_before_bytes": 134144, "baseline_active_after_bytes": 134144, "baseline_repeat20_released": "PASS", "candidate_minus_baseline_peak_bytes": -85504, "peak_definition": "Warmed PyTorch NPU active allocations for one complete prepared.run; excludes retained inputs and prepare buffers."}}
+{"id": "slot_perf_large", "engineering": {"active_before_bytes": 787456, "active_after_bytes": 787456, "peak_increment_bytes": 8389120, "output_bytes": 8388608, "repeat20_released": "PASS", "two_streams": "PASS", "retained_outputs_independent": "PASS", "baseline_peak_increment_bytes": 44044288, "baseline_output_bytes": 8388608, "baseline_active_before_bytes": 787456, "baseline_active_after_bytes": 787456, "baseline_repeat20_released": "PASS", "candidate_minus_baseline_peak_bytes": -35655168, "peak_definition": "Warmed PyTorch NPU active allocations for one complete prepared.run; excludes retained inputs and prepare buffers."}}
+{
+  "slot_perf_small": {
+    "active_before_bytes": 134144,
+    "active_after_bytes": 134144,
+    "peak_increment_bytes": 16896,
+    "output_bytes": 16384,
+    "repeat20_released": "PASS",
+    "two_streams": "PASS",
+    "retained_outputs_independent": "PASS",
+    "baseline_peak_increment_bytes": 102400,
+    "baseline_output_bytes": 16384,
+    "baseline_active_before_bytes": 134144,
+    "baseline_active_after_bytes": 134144,
+    "baseline_repeat20_released": "PASS",
+    "candidate_minus_baseline_peak_bytes": -85504,
+    "peak_definition": "Warmed PyTorch NPU active allocations for one complete prepared.run; excludes retained inputs and prepare buffers."
+  },
+  "slot_perf_large": {
+    "active_before_bytes": 787456,
+    "active_after_bytes": 787456,
+    "peak_increment_bytes": 8389120,
+    "output_bytes": 8388608,
+    "repeat20_released": "PASS",
+    "two_streams": "PASS",
+    "retained_outputs_independent": "PASS",
+    "baseline_peak_increment_bytes": 44044288,
+    "baseline_output_bytes": 8388608,
+    "baseline_active_before_bytes": 787456,
+    "baseline_active_after_bytes": 787456,
+    "baseline_repeat20_released": "PASS",
+    "candidate_minus_baseline_peak_bytes": -35655168,
+    "peak_definition": "Warmed PyTorch NPU active allocations for one complete prepared.run; excludes retained inputs and prepare buffers."
+  }
+}

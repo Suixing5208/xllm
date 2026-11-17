@@ -15,8 +15,8 @@ repos:
   rev: v2.4.1
   hooks:
   - id: codespell
-    # Frozen publisher acceptance data; keep its source hash unchanged.
-    exclude: ^xllm/core/kernels/npu/xllm_ops/token_slot_translate/case\.json$
+    # Preserve frozen publisher data and verbatim device runtime logs.
+    exclude: ^xllm/core/kernels/npu/xllm_ops/token_slot_translate/(case\.json|task_submission/.*\.log)$
     args: [
       --toml, pyproject.toml,
       '--skip', 'build/**,third_party/**,*.svg,*.ptx.h,docs/package-lock.json',

@@ -1,0 +1,272 @@
+{
+  "cases": [
+    {
+      "id": "slot_route_below",
+      "status": "PASS",
+      "checks": {
+        "candidate_mismatches": 0,
+        "baseline_mismatches": 0,
+        "second_call_mismatches": 0,
+        "direct_run_mismatches": 0,
+        "shape": true,
+        "dtype": true,
+        "npu": true,
+        "contiguous": true,
+        "inputs_unchanged": true,
+        "independent_storage": true
+      },
+      "shape": [
+        8,
+        4095
+      ],
+      "input_shapes": [
+        [
+          4095
+        ],
+        [
+          8,
+          509
+        ]
+      ],
+      "attributes": {
+        "block_size": 64
+      }
+    },
+    {
+      "id": "slot_route_at_pow2",
+      "status": "PASS",
+      "checks": {
+        "candidate_mismatches": 0,
+        "baseline_mismatches": 0,
+        "second_call_mismatches": 0,
+        "direct_run_mismatches": 0,
+        "shape": true,
+        "dtype": true,
+        "npu": true,
+        "contiguous": true,
+        "inputs_unchanged": true,
+        "independent_storage": true
+      },
+      "shape": [
+        8,
+        4096
+      ],
+      "input_shapes": [
+        [
+          4096
+        ],
+        [
+          8,
+          509
+        ]
+      ],
+      "attributes": {
+        "block_size": 64
+      }
+    },
+    {
+      "id": "slot_route_at_nonpower",
+      "status": "PASS",
+      "checks": {
+        "candidate_mismatches": 0,
+        "baseline_mismatches": 0,
+        "second_call_mismatches": 0,
+        "direct_run_mismatches": 0,
+        "shape": true,
+        "dtype": true,
+        "npu": true,
+        "contiguous": true,
+        "inputs_unchanged": true,
+        "independent_storage": true
+      },
+      "shape": [
+        8,
+        4096
+      ],
+      "input_shapes": [
+        [
+          4096
+        ],
+        [
+          8,
+          509
+        ]
+      ],
+      "attributes": {
+        "block_size": 96
+      }
+    },
+    {
+      "id": "slot_wide_page_divmod",
+      "status": "PASS",
+      "checks": {
+        "candidate_mismatches": 0,
+        "baseline_mismatches": 0,
+        "second_call_mismatches": 0,
+        "direct_run_mismatches": 0,
+        "shape": true,
+        "dtype": true,
+        "npu": true,
+        "contiguous": true,
+        "inputs_unchanged": true,
+        "independent_storage": true
+      },
+      "shape": [
+        8
+      ],
+      "input_shapes": [
+        [
+          8
+        ],
+        [
+          3
+        ]
+      ],
+      "attributes": {
+        "block_size": 1073741823
+      }
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "slot_route_at_pow2",
+      "candidate_us": [
+        68.26425,
+        67.23205,
+        67.4047,
+        66.63065,
+        67.4543,
+        66.46945
+      ],
+      "baseline_us": [
+        195.00705,
+        193.0856,
+        193.82535,
+        192.003,
+        193.9527,
+        192.2792
+      ],
+      "round_execution_order": [
+        [
+          "baseline",
+          "candidate"
+        ],
+        [
+          "candidate",
+          "baseline"
+        ],
+        [
+          "baseline",
+          "candidate"
+        ],
+        [
+          "candidate",
+          "baseline"
+        ],
+        [
+          "baseline",
+          "candidate"
+        ],
+        [
+          "candidate",
+          "baseline"
+        ]
+      ],
+      "saving_us": [
+        126.74279999999999,
+        125.85355,
+        126.42064999999998,
+        125.37234999999998,
+        126.49839999999999,
+        125.80975000000001
+      ],
+      "candidate_mean_us": 67.24256666666668,
+      "baseline_mean_us": 193.35881666666666,
+      "candidate_median_us": 67.318375,
+      "baseline_median_us": 193.45547499999998,
+      "mean_saving_us": 126.11624999999998,
+      "median_saving_us": 126.13709999999998,
+      "saving_bootstrap_95ci_us": [
+        125.72042499999999,
+        126.48720833333333
+      ],
+      "target_mean_us": null,
+      "checks": {
+        "mean_saving_positive": true,
+        "median_saving_positive": true,
+        "confidence_lower_positive": true
+      },
+      "status": "MEASURED"
+    },
+    {
+      "id": "slot_route_at_nonpower",
+      "candidate_us": [
+        74.3036,
+        74.07915,
+        74.35885,
+        74.10535,
+        74.34035,
+        74.104
+      ],
+      "baseline_us": [
+        193.9887,
+        192.03175,
+        193.3331,
+        192.38645,
+        193.48845,
+        192.5099
+      ],
+      "round_execution_order": [
+        [
+          "baseline",
+          "candidate"
+        ],
+        [
+          "candidate",
+          "baseline"
+        ],
+        [
+          "baseline",
+          "candidate"
+        ],
+        [
+          "candidate",
+          "baseline"
+        ],
+        [
+          "baseline",
+          "candidate"
+        ],
+        [
+          "candidate",
+          "baseline"
+        ]
+      ],
+      "saving_us": [
+        119.68509999999999,
+        117.95259999999999,
+        118.97425,
+        118.2811,
+        119.1481,
+        118.40589999999999
+      ],
+      "candidate_mean_us": 74.21521666666666,
+      "baseline_mean_us": 192.95639166666666,
+      "candidate_median_us": 74.204475,
+      "baseline_median_us": 192.92149999999998,
+      "mean_saving_us": 118.741175,
+      "median_saving_us": 118.71702499999998,
+      "saving_bootstrap_95ci_us": [
+        118.30295,
+        119.21735
+      ],
+      "target_mean_us": null,
+      "checks": {
+        "mean_saving_positive": true,
+        "median_saving_positive": true,
+        "confidence_lower_positive": true
+      },
+      "status": "MEASURED"
+    }
+  ]
+}
