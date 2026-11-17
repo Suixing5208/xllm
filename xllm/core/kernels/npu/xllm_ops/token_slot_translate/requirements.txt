@@ -1,0 +1,6 @@
+# Verified with Python 3.12.13, CANN 9.1.0, Atlas A3.
+torch==2.10.0
+torch-npu==2.10.0.post4
+triton-ascend==3.2.2
+# Report generation only; not needed by solution.py.
+openpyxl>=3.1,<4
